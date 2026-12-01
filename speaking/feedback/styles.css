@@ -34,13 +34,14 @@
   text-transform: uppercase;
 }
 
-.answer, .diagnosis, .action, .source-note {
+.answer, .original, .diagnosis, .action, .source-note {
   padding: 16px 18px;
   border-radius: 11px;
   line-height: 1.75;
 }
 
 .answer { border-left: 4px solid #52a887; background: #eff8f4; }
+.original { border-left: 4px solid #8994a8; background: #f4f6f9; }
 .diagnosis { border-left: 4px solid #d99a19; background: #fff8e8; }
 .action { border-left: 4px solid #6983d0; background: #f1f4ff; }
 .source-note { border: 1px solid #e1e6f0; background: #f7f8fb; color: #536078; }
