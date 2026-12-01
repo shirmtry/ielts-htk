@@ -8,6 +8,7 @@ Kho lưu trữ tài liệu IELTS và nội dung luyện thi.
 - Bốn ảnh JPG được cung cấp cùng bộ tài liệu.
 - [Trang GitHub Pages](https://shirmtry.github.io/ielts-htk/)
 - [Speaking toolkit: công thức, chunk và từ vựng](https://shirmtry.github.io/ielts-htk/speaking/)
+- [Speaking feedback: lỗi thường gặp và câu trả lời đã cải thiện](https://shirmtry.github.io/ielts-htk/speaking/feedback/)
 
 ## GitHub Pages
 
