@@ -7,6 +7,7 @@ Kho lưu trữ tài liệu IELTS và nội dung luyện thi.
 - Tài liệu PDF và DOCX về kết quả IELTS, phản hồi và câu trả lời luyện nói.
 - Bốn ảnh JPG được cung cấp cùng bộ tài liệu.
 - [Trang GitHub Pages](https://shirmtry.github.io/ielts-htk/)
+- [Speaking toolkit: công thức, chunk và từ vựng](https://shirmtry.github.io/ielts-htk/speaking/)
 
 ## GitHub Pages
 
