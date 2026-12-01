@@ -1,0 +1,23 @@
+.env
+.env.*
+!.env.example
+*.local
+
+# Local caches and test artifacts
+.cache/
+.pytest_cache/
+.playwright/
+test-results/
+playwright-report/
+__pycache__/
+*.py[cod]
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Personal result documents excluded from this public repository
+934.docx
+"IELTS Result (4).docx"

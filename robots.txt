@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://shirmtry.github.io/ielts-htk/sitemap.xml
